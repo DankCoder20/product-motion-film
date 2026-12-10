@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Motion Film"
+  short_description: "Reference-led product films with synchronized sound"
+  default_prompt: "Use $product-motion-film to turn my product docs and video/audio references into an editable Remotion film and a verified MP4."

@@ -1,0 +1,14 @@
+{
+  "mode": "create",
+  "product": "Your product name",
+  "product_docs": ["docs/product.md"],
+  "references": {"video": "assets/reference/motion.mp4", "audio": "assets/reference/rhythm.mp3"},
+  "reference_intent": "Study choreography and rhythmic character; do not copy identity or soundtrack",
+  "delivery": {"width": 1080, "height": 1920, "fps": "30/1", "duration_frames": 300},
+  "brand": {"tokens_source": "src/styles/theme.css", "logo": "public/brand/logo.svg", "fonts": []},
+  "audio_mode": "reference-only",
+  "locked_scenes": [],
+  "claims_file": "production/claims.json",
+  "deliverables": ["editable source", "opening preview", "final MP4", "audio-only mix"],
+  "note": "Illustrative paths and format only. Replace with located assets and agreed requirements."
+}

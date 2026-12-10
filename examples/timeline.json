@@ -1,0 +1,14 @@
+{
+  "fps": "30/1",
+  "duration_frames": 300,
+  "scenes": [
+    {"id": "problem", "start_frame": 0, "end_frame": 90, "idea": "Establish the friction", "handoff": "Typographic counter becomes a geometric aperture"},
+    {"id": "mechanism", "start_frame": 90, "end_frame": 210, "idea": "Show one documented product mechanism", "handoff": "Geometry resolves into the brand motif"},
+    {"id": "brand", "start_frame": 210, "end_frame": 300, "idea": "Readable identity and next step", "handoff": "Hold and resolve"}
+  ],
+  "cues": [
+    {"id": "type-contact", "frame": 12, "kind": "impact"},
+    {"id": "mechanism-lock", "frame": 160, "kind": "snap"},
+    {"id": "brand-settlement", "frame": 226, "kind": "signature"}
+  ]
+}
