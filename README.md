@@ -4,6 +4,14 @@ A reusable agent skill for creating and refining reference-led product films wit
 
 Provide product documentation, brand assets and creative references. The skill studies those inputs, develops a claim-supported story, validates an opening render, completes the animation and audio, and checks the final encoded MP4. It also supports focused revisions and audio-only work with locked picture.
 
+## Demo · Monk CI
+
+[![Animated preview of the Monk CI film showing Docker layers being saved and reused](monk-ci-preview.gif)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/demo/monk-ci.mp4)
+
+[Watch the full film with sound](https://raw.githubusercontent.com/DankCoder20/product-motion-film/demo/monk-ci.mp4) · 31.2 seconds · 1080 × 1920 · 30 fps
+
+The preview shows how the film explains Docker caching. The unchanged layers stay in place while the changed layer rebuilds. The full film pairs the animation with a soundtrack edited from supplied stems.
+
 ## Install
 
 Install from GitHub with the skills CLI:
@@ -55,7 +63,7 @@ Timeline validation checks contiguous primary scenes using `[start_frame, end_fr
 
 ## Package and rights
 
-The original instructions, examples and helpers in this package are MIT licensed. Third-party tools retain their own licenses and terms, including any Remotion licensing obligations. No third-party skill code is bundled. No reference soundtrack, product logo, font, production media, credentials or private product document is included or licensed by this package.
+The original instructions, examples and helpers in this package are MIT licensed. Third-party tools retain their own licenses and terms, including any Remotion licensing obligations. No third-party skill code is bundled. The Monk CI demo, preview, branding and soundtrack are excluded from the MIT license. The source recordings and private product documents are not distributed.
 
 Before sharing a resulting project, review its asset manifest and exclude material that cannot be redistributed. Public accessibility of a reference or catalog item is not permission to republish it.
 
