@@ -8,7 +8,7 @@ Provide product documentation, brand assets and creative references. The skill s
 
 [![Animated preview of the Monk CI film showing Docker layers being saved and reused](monk-ci-preview.gif)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/5f3c8f0609f00d6248c3982d256be32fff68c73e/monk-ci.mp4)
 
-[Download the full film with sound (MP4)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/5f3c8f0609f00d6248c3982d256be32fff68c73e/monk-ci.mp4) Â· 31.2 seconds Â· 1080 Ã— 1920 Â· 30 fps
+[Download the full film with sound (MP4)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/5f3c8f0609f00d6248c3982d256be32fff68c73e/monk-ci.mp4) Â· 31.2 seconds at 30fps
 
 The preview shows how the film explains Docker caching. The unchanged layers stay in place while the changed layer rebuilds. The full film pairs the animation with a soundtrack edited from supplied stems.
 
