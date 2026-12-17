@@ -4,11 +4,11 @@ A reusable agent skill for creating and refining reference-led product films wit
 
 Provide product documentation, brand assets and creative references. The skill studies those inputs, develops a claim-supported story, validates an opening render, completes the animation and audio, and checks the final encoded MP4. It also supports focused revisions and audio-only work with locked picture.
 
-## Demo · Monk CI
+## Demo Â· Monk CI
 
-[![Animated preview of the Monk CI film showing Docker layers being saved and reused](monk-ci-preview.gif)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/demo/monk-ci.mp4)
+[![Animated preview of the Monk CI film showing Docker layers being saved and reused](monk-ci-preview.gif)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/5f3c8f0609f00d6248c3982d256be32fff68c73e/monk-ci.mp4)
 
-[Watch the full film with sound](https://raw.githubusercontent.com/DankCoder20/product-motion-film/demo/monk-ci.mp4) · 31.2 seconds · 1080 × 1920 · 30 fps
+[Download the full film with sound (MP4)](https://raw.githubusercontent.com/DankCoder20/product-motion-film/5f3c8f0609f00d6248c3982d256be32fff68c73e/monk-ci.mp4) Â· 31.2 seconds Â· 1080 Ã— 1920 Â· 30 fps
 
 The preview shows how the film explains Docker caching. The unchanged layers stay in place while the changed layer rebuilds. The full film pairs the animation with a soundtrack edited from supplied stems.
 
